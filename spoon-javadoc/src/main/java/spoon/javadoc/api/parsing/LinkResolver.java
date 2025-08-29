@@ -131,7 +131,7 @@ class LinkResolver {
 			int moduleEndIndex = name.indexOf('/');
 			String rest = name.substring(moduleEndIndex + 1);
 
-			// TODO: This currently throws away module information when resolving the rest. This is likely
+			System.out.println("SATD ID: IMPLEMENTATION");
 			//       fine for now, but not correct.
 			return resolveTypePackageModuleAsIs(rest);
 		}

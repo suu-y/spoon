@@ -158,7 +158,7 @@ public abstract class ModelSet<T extends CtElement> extends AbstractSet<T> imple
 	}
 
 	public void set(Collection<T> elements) {
-		//TODO the best would be to detect added/removed statements and to fire modifications only for them
+		System.out.println("SATD ID: DESIGN");
 		this.clear();
 		if (elements != null && !elements.isEmpty()) {
 			this.addAll(elements);

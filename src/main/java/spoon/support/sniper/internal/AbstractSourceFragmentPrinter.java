@@ -115,7 +115,7 @@ abstract class AbstractSourceFragmentPrinter implements SourceFragmentPrinter {
 		if (event instanceof TokenPrinterEvent) {
 			TokenPrinterEvent tpe = (TokenPrinterEvent) event;
 			if (tpe.getType().isTab()) {
-				//TODO may be we should send origin tabs from origin sources too?
+				System.out.println("SATD ID: DESIGN");
 				//to have printed elements aligned same like origin sources and not like DJPP would like it
 				//but may be it is not good idea
 

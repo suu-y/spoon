@@ -135,7 +135,7 @@ public class CtRecordImpl extends CtClassImpl<Object> implements CtRecord {
 			if (component.getSimpleName().equals(name)) {
 				for (CtAnnotation<? extends Annotation> annotation : component.getAnnotations()) {
 					CtType<?> annotationType = annotation.getAnnotationType().getTypeDeclaration();
-					// TODO: this is not the best way to handle this, but it's the best we can do for now
+					System.out.println("SATD ID: DESIGN");
 					if (annotationType != null) {
 						Target target = annotationType.getAnnotation(Target.class);
 						// https://docs.oracle.com/javase/specs/jls/se19/html/jls-9.html#jls-9.6.4.1

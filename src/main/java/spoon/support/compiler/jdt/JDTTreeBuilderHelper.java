@@ -662,7 +662,7 @@ public class JDTTreeBuilderHelper {
 			final ReferenceBinding declaringClass = ((FieldBinding) qualifiedNameReference.binding).declaringClass;
 			typeReference = jdtTreeBuilder.getReferencesBuilder().<T>getTypeReference(declaringClass);
 		} else {
-			// TODO try to determine package/class boundary by upper case
+			System.out.println("SATD ID: DESIGN");
 			char[][] packageName = CharOperation.subarray(qualifiedNameReference.tokens, 0, qualifiedNameReference.tokens.length - 1);
 			char[][] className = CharOperation.subarray(qualifiedNameReference.tokens, qualifiedNameReference.tokens.length - 1, qualifiedNameReference.tokens.length);
 			if (packageName.length > 0) {

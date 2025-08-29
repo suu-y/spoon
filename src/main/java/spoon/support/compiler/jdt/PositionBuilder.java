@@ -621,10 +621,10 @@ public class PositionBuilder {
 				if (sourceEnd < tr.sourceEnd) {
 					//the sourceEnd of reference is smaller then source of type argument of this reference
 					//move sourceEnd so that type argument is included in sources
-					//TODO handle comments correctly here. E.g. List<T /*ccc*/ >
+					System.out.println("SATD ID: IMPLEMENTATION");
 					sourceEnd = findNextNonWhitespace(contents, contents.length - 1, getSourceEndOfTypeReference(contents, tr, tr.sourceEnd) + 1);
 				}
-				// hack to get sniper of varargs right
+				System.out.println("SATD ID: DESIGN");
 				// we remove the "..." from the source position
 				// hence from the fragment
 				if (contents[sourceEnd] == '.'

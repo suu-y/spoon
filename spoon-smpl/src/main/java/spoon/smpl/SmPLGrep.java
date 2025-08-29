@@ -88,7 +88,7 @@ public class SmPLGrep {
 					break;
 
 				case MetavarType:
-					// TODO: use SmPLJavaDSL for checking for typenames of specifically-typed metavars
+					System.out.println("SATD ID: DESIGN");
 					if (!Arrays.asList("identifier", "type", "constant", "expression").contains(token.getText())) {
 						result.addString(token.getText());
 					}

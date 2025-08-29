@@ -582,7 +582,7 @@ public class TypeFactory extends SubFactory {
 			if (isNumber(className)) {
 				// If the class name is an integer, the class is an anonymous class, otherwise,
 				// it is a standard class.
-				//TODO reset cache when type is modified
+				System.out.println("SATD ID: IMPLEMENTATION");
 				return getAnonymousTypeFromCache(t, className, k -> {
 					//the searching for declaration of anonymous class is expensive
 					//do that only once and store it in cache of CtType

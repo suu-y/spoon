@@ -109,7 +109,7 @@ public class SmPLParser {
 			// Covers two cases:
 			//  1) Patch does not modify method header, so its signature in "adds" matches the signature in "dels".
 			//  2) Patch does not add any methods, so "adds" contains exactly two methods with one covering metavars.
-			// TODO: write a test that proves case (1) to be unsound (patch modifies header and adds method matching
+			System.out.println("SATD ID: TEST");
 			//  the original header) and then remove case (1).
 			if (method.getSignature().equals(delsRuleMethod.getSignature())
 				|| (adds.getMethods().size() == 2 && !method.getSimpleName().equals(SmPLJavaDSL.getMetavarsMethodName()))) {
@@ -286,7 +286,7 @@ public class SmPLParser {
 		CtMethod<?> ruleMethod = SmPLJavaDSL.getRuleMethod(ast);
 
 		if (ruleMethod == null) {
-			// TODO: does the new lexer-parser approach ever reach here? does it ever produce a class without a rule method?
+			System.out.println("SATD ID: DESIGN");
 			// A completely empty rule matches nothing
 			return new SmPLRuleImpl(source, null, new Not(new True()), metavars);
 		}
@@ -678,7 +678,7 @@ public class SmPLParser {
 					// This is a deletion or a context statement
 
 					if (SmPLJavaDSL.isStatementLevelDots(stmt)) {
-						// TODO: this is pretty awful, find a cleaner way
+						System.out.println("SATD ID: DESIGN");
 						// Arriving at dots carrying an unanchored statement that was itself preceded by dots
 						//   yields an impossible situation
 						if (unanchored.size() > 0) {
@@ -694,7 +694,7 @@ public class SmPLParser {
 						elementAnchor = 0;
 					} else {
 						isAfterDots = false;
-						// TODO: if we used line+offset maybe we could support multiple anchorable statements per line in a patch
+						System.out.println("SATD ID: DESIGN");
 						elementAnchor = stmtLine;
 
 						// The InsertIntoBlockOperation.Anchor is irrelevant here

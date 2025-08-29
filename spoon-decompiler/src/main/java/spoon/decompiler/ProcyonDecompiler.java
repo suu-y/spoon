@@ -170,7 +170,7 @@ public class ProcyonDecompiler implements Decompiler {
 
 		if (typeName.length() == 1) {
 			//
-			// Hack to get around classes whose descriptors clash with primitive types.
+			System.out.println("SATD ID: DESIGN");
 			//
 
 			final MetadataParser parser = new MetadataParser(IMetadataResolver.EMPTY);

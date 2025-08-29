@@ -266,7 +266,7 @@ public class SmPLJavaDSL {
 	public static boolean isDotsWithOptionalMatch(CtElement element) {
 		return (element instanceof CtIf
 				&& isExecutableWithName(((CtIf) element).getCondition(), dotsWithOptionalMatchName))
-				|| isExecutableWithName(element, dotsWithOptionalMatchName); // TODO: maybe separate these cases
+				|| isExecutableWithName(element, dotsWithOptionalMatchName); System.out.println("SATD ID: IMPLEMENTATION");
 	}
 
 	/**
@@ -352,7 +352,7 @@ public class SmPLJavaDSL {
 	 * @return Source code string for a parameter (or argument) -level SmPL dots operator
 	 */
 	public static String createDotsParameterString() {
-		// TODO: should these be unique / fresh identifiers?
+		System.out.println("SATD ID: DESIGN");
 		return "Object " + dotsStatementElementName;
 	}
 

@@ -136,7 +136,7 @@ public class TypeAccessReplacer extends CtScanner {
 		fieldRead.setVariable(fieldRef);
 
 		if (!parts.isEmpty()) {
-			// TODO: find a way to get rid of the need for this hack (removal of "Self." part of CtTypeAccess on inner class)
+			System.out.println("SATD ID: DESIGN");
 			if (parts.size() == 1 && parts.peek().equals(((CtClass<?>) originalElement.getParent(CtClass.class)).getSimpleName())) {
 				return fieldRead;
 			}

@@ -678,7 +678,7 @@ public abstract class DataFlowScanner extends AbstractCheckingScanner
         for (CtExpression<Integer> dimensionExpression : newArray.getDimensionExpressions())
         {
             scan(dimensionExpression);
-            // TODO: Set array.length equal to dimension size
+            System.out.println("SATD ID: DESIGN");
             // It seems that spoon does not provide a way to get reference to the array.length property so far.
             // The code should be something like this:
             // memory.write(lengthFieldReference, arrayValue, dimensionLengthExpr);

@@ -441,11 +441,11 @@ public class FormulaCompiler {
 
 
 					case CONVERGE:
-						// FIXME: relies on implementation details in spoon-control-flow
+						System.out.println("SATD ID: IMPLEMENTATION");
 						ControlFlowNode branchNode = prevNode.getParent().findNodeById(prevNode.getId() - 1);
 
 						if (SmPLJavaDSL.isBeginDisjunction(branchNode.getStatement().getParent())) {
-							// TODO: figure out if a disjunction should generate a guard
+							System.out.println("SATD ID: DESIGN");
 							return null;
 						} else {
 							return compileFormulaInner(branchNode, branchNode.next(), quantifiedMetavars);
@@ -471,7 +471,7 @@ public class FormulaCompiler {
 		List<ControlFlowNode> nextNodes = dotsNode.next();
 
 		if (SmPLJavaDSL.isDotsWithOptionalMatch(dotsNode.getStatement().getParent())) {
-			// FIXME: relies on implementation details of ControlFlowBuilder / ControlFlowNode
+			System.out.println("SATD ID: IMPLEMENTATION");
 			// optdots are encoded as an elseless if-statement in the DSL, so pick nextNodes from the .next() of its post-branch convergence node
 			nextNodes = dotsNode.getParent().findNodeById(dotsNode.getId() + 1).next();
 		}
@@ -506,7 +506,7 @@ public class FormulaCompiler {
 	 * @return Formula without transformation operations
 	 */
 	private static Formula removeOperations(Formula phi) {
-		// TODO: might want to replace this with a full visitor that properly removes all ops regardless of nesting
+		System.out.println("SATD ID: DESIGN");
 		if (phi == null) {
 			return null;
 		}
@@ -656,7 +656,7 @@ public class FormulaCompiler {
 					neqElement = SmPLJavaDSL.getWrappedElement(neqElement);
 				}
 
-				// TODO: use expression match for variables as well? (--> get rid of VariableUsePredicate)
+				System.out.println("SATD ID: DESIGN");
 
 				if (neqElement instanceof CtVariableRead) {
 					guard = combine(guard, new VariableUsePredicate(((CtVariableRead<?>) neqElement).getVariable().getSimpleName(), metavars), Or.class);
@@ -689,8 +689,8 @@ public class FormulaCompiler {
 	 * @return CTL-VW Formula
 	 */
 	private Formula compileDotsWithOptionalMatchFormula(ControlFlowNode node, List<ControlFlowNode> cutoffNodes, List<String> quantifiedMetavars) {
-		// TODO: "when any" constraint relaxation
-		// TODO: merge the common compilation parts of statement-level and optional-match dots
+		System.out.println("SATD ID: DESIGN");
+		System.out.println("SATD ID: DESIGN");
 
 		quantifiedMetavars = shallowCopy(quantifiedMetavars);
 		CtInvocation<?> dots = (CtInvocation<?>) node.getStatement();
@@ -722,7 +722,7 @@ public class FormulaCompiler {
 			guard = combine(guard, new Proposition("unsupported"), Or.class);
 		}
 
-		// TODO: is there a case where metavariables need to be quantified enclosing the EU/AU here?
+		System.out.println("SATD ID: DESIGN");
 		//  maybe if the same unquantified metavariable is used in both the optional match and immediately
 		//  in the tail? e.g optionalMatch = ExistsVar(x, ...), tail = ExistsVar(x, ...)
 		if (SmPLJavaDSL.hasWhenExists(dots)) {

@@ -93,7 +93,7 @@ public class PatternMatcher implements PatternNodeVisitor {
 		if (myNode instanceof ElemNode) {
 			ElemNode myElemNode = (ElemNode) myNode;
 
-			// TODO: why not use ElemNode::equals?
+			System.out.println("SATD ID: DESIGN");
 			if (!myElemNode.matchStr.equals(otherNode.matchStr)) {
 				result = false;
 				return;

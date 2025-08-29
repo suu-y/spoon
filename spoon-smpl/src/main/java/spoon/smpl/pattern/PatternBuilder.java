@@ -246,7 +246,7 @@ public class PatternBuilder implements CtVisitor {
 	public <R> void visitCtBlock(CtBlock<R> ctBlock) {
 		ElemNode result = new ElemNode(ctBlock);
 
-		// TODO: add a type ListNode and get rid of this hack
+		System.out.println("SATD ID: DESIGN");
 		result.subPatterns.put("numstatements", new ValueNode(ctBlock.getStatements().size(), null));
 
 		int n = 0;
@@ -324,7 +324,7 @@ public class PatternBuilder implements CtVisitor {
 	public <T> void visitCtExecutableReference(CtExecutableReference<T> ctExecutableReference) {
 		ElemNode result = new ElemNode(ctExecutableReference);
 
-		// TODO: why has this been disabled?
+		System.out.println("SATD ID: IMPLEMENTATION");
 		/*CtTypeReference<?> declType = ctExecutableReference.getDeclaringType();
 
 		if (declType != null && !declType.getSimpleName().equals(SmPLJavaDSL.getUnspecifiedElementOrTypeName())) {
@@ -418,7 +418,7 @@ public class PatternBuilder implements CtVisitor {
 		result.subPatterns.put("numargs", new ValueNode(numargs, numargs));
 
 		for (int i = 0; i < numargs; ++i) {
-			// TODO: also include argument types?
+			System.out.println("SATD ID: DESIGN");
 			ctInvocation.getArguments().get(i).accept(this);
 			result.subPatterns.put("arg" + Integer.toString(i), resultStack.pop());
 		}
@@ -506,7 +506,7 @@ public class PatternBuilder implements CtVisitor {
 		result.subPatterns.put("numargs", new ValueNode(numargs, numargs));
 
 		for (int i = 0; i < numargs; ++i) {
-			// TODO: also include argument types?
+			System.out.println("SATD ID: DESIGN");
 			ctConstructorCall.getArguments().get(i).accept(this);
 			result.subPatterns.put("arg" + Integer.toString(i), resultStack.pop());
 		}

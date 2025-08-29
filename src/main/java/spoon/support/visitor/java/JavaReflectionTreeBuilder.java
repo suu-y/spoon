@@ -496,7 +496,7 @@ public class JavaReflectionTreeBuilder extends JavaReflectionVisitorImpl {
 
 			@Override
 			public void addType(CtType<?> aType) {
-				//TODO check if it is needed
+				System.out.println("SATD ID: IMPLEMENTATION");
 				this.getClass();
 			}
 		};

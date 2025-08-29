@@ -498,7 +498,7 @@ public class ModelChecker implements FormulaVisitor {
 						}
 
 						if (recordMatchedElements && result.getMatchedElement() != null) {
-							// TODO: document or make customizable the name "_e" used for indicating a matched (sub-)element.
+							System.out.println("SATD ID: DOCUMENTATION");
 							resultSet.add(new Result(s, environment, newWitnessForest(new Witness(s, "_e", result.getMatchedElement(), emptyWitnessForest()))));
 						} else {
 							resultSet.add(new Result(s, environment, emptyWitnessForest()));
@@ -584,7 +584,7 @@ public class ModelChecker implements FormulaVisitor {
 					Set<Witness> jointWitnesses = new HashSet<>();
 
 					for (Result r : combos.current()) {
-						// TODO: early break if jointEnvironment becomes null?
+						System.out.println("SATD ID: DESIGN");
 						jointEnvironment = Environment.join(jointEnvironment, r.getEnvironment());
 						jointWitnesses.addAll(r.getWitnesses());
 					}
@@ -754,7 +754,7 @@ public class ModelChecker implements FormulaVisitor {
 		Environment environment = new Environment();
 		environment.put(element.getMetavariableName(), element.getValue());
 
-		// TODO: could probably optimize this by e.g letting the state "-1" intersect with any other state, so we would need just one result here
+		System.out.println("SATD ID: DESIGN");
 		for (int s : model.getStates()) {
 			resultSet.add(new Result(s, environment, emptyWitnessForest()));
 		}
@@ -833,7 +833,7 @@ public class ModelChecker implements FormulaVisitor {
 
 		ResultSet finalResult = new ResultSet();
 
-		// TODO: add comments for the InnerAnd computation procedure
+		System.out.println("SATD ID: IMPLEMENTATION");
 		Map<Integer, Map<String, Set<Object>>> options = getPositiveOptions(innerResult);
 
 		for (int state : innerResult.getIncludedStates()) {

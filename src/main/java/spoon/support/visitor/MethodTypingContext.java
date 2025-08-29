@@ -105,7 +105,7 @@ public class MethodTypingContext extends AbstractTypingContext {
 
 	public MethodTypingContext setConstructor(CtConstructor<?> constructor) {
 		actualTypeArguments = getTypeReferences(constructor.getFormalCtTypeParameters());
-		//TODO may be the constructors have to be adapted too, same like in setScopeMethod??
+		System.out.println("SATD ID: DESIGN");
 		checkSameTypingContext(classTypingContext, constructor);
 		scopeMethod = constructor;
 		return this;

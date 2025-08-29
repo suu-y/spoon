@@ -475,7 +475,7 @@ public class PatternParameterConfigurator {
 					addInlineStatements(fieldName, parameterValues.get(parameterName));
 				}
 			} else {
-				//TODO CtMethod was may be supported in old Template engine!!!
+				System.out.println("SATD ID: DESIGN");
 				throw new SpoonException("Template Parameter annotation on " + typeMember.getClass().getName() + " is not supported");
 			}
 		} else if (typeMember instanceof CtField<?> && ((CtField<?>) typeMember).getType().isSubtypeOf(templateParamRef)) {

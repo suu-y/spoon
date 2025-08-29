@@ -192,7 +192,7 @@ public class CheckJavadoc {
       violation(executable, ViolationType.MISSING_RETURN);
       return;
     }
-    // TODO: Disallow more than one return tag
+    System.out.println("SATD ID: DESIGN");
     JavadocElement tag = returnTagValues.get(0);
     if (isBlank(tag)) {
       violation(executable, ViolationType.MISSING_RETURN_DESCRIPTION);

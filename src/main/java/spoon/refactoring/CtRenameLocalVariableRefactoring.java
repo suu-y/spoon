@@ -162,7 +162,7 @@ public class CtRenameLocalVariableRefactoring extends AbstractRenameRefactoring<
 			public boolean matches(CtElement element) {
 				if (element instanceof CtType<?>) {
 					CtType<?> localClass = (CtType<?>) element;
-					//TODO use faster hasField, implemented using map(new AllFieldsFunction()).select(new NameFilter(newName)).first()!=null
+					System.out.println("SATD ID: IMPLEMENTATION");
 					Collection<CtFieldReference<?>> fields = localClass.getAllFields();
 					for (CtFieldReference<?> fieldRef : fields) {
 						if (newName.equals(fieldRef.getSimpleName())) {

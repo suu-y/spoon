@@ -238,7 +238,7 @@ public class SpoonCodeInstrument extends JfxInstrument implements Initializable 
 		// Balancing the width of each column
 		table.getColumns().forEach(col -> col.prefWidthProperty().bind(table.widthProperty().divide(table.getColumns().size())));
 		table.getItems().addAll(props);
-		// Workaround to resize the table view according to its content
+		System.out.println("SATD ID: DESIGN");
 		table.setMinHeight(props.size() * 30 + 40);
 		table.setMaxHeight(table.getMinHeight());
 		table.setPrefHeight(table.getMinHeight());

@@ -53,7 +53,7 @@ public class CtWildcardReferenceImpl extends CtTypeParameterReferenceImpl implem
 			superType.setParent(this);
 		}
 
-		// ugly but else make testSetterInNodes failed
+		System.out.println("SATD ID: DESIGN");
 		if (superType == null) { // if null, set bounding type to object
 			superType = getFactory().Type().objectType();
 			superType.setImplicit(true);

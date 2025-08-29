@@ -358,7 +358,7 @@ public class TypeAdaptor {
 			if (!firstType.equals(secondType)) {
 				// Oh no, we need to do complicated type adaption checking to properly account for
 				// formal method parameters changing the erasure
-				// TODO: Check if we can short-circuit based on that knowledge
+				System.out.println("SATD ID: IMPLEMENTATION");
 				return isOverriding(first, second) || isOverriding(second, first);
 			}
 		}

@@ -595,7 +595,7 @@ public class SmPLMethodCFG {
 	 * @return Convergence node corresponding to given branch node
 	 */
 	private static ControlFlowNode findPostBranchConvergenceNode(ControlFlowNode node) {
-		// FIXME: this relies on implementation details of ControlFlowBuilder::visitCtIf and ControlFlowNode.count
+		System.out.println("SATD ID: IMPLEMENTATION");
 		// A good fix would be adding this info explicitly to spoon-control-flow, e.g by having
 		// ControlFlowNodes have a field .postBranchConverge that was set to the specific
 		// convergence node created for the branch, and having a method ControlFlowNode::getPostBranchConvergenceNode
@@ -609,7 +609,7 @@ public class SmPLMethodCFG {
 	 * @return Convergence node corresponding to given TRY node
 	 */
 	private static ControlFlowNode findPostTryConvergenceNode(ControlFlowNode node) {
-		// FIXME: same issue as findPostBranchConvergenceNode
+		System.out.println("SATD ID: DEFECT");
 		return node.getParent().findNodeById(node.getId() + 1);
 	}
 
@@ -693,7 +693,7 @@ public class SmPLMethodCFG {
 					}
 				}
 
-				// FIXME: relies on implementation details of ControlFlowBuilder and ControlFlowNode
+				System.out.println("SATD ID: IMPLEMENTATION");
 				ControlFlowNode postConvergeNode = node.getParent().findNodeById(node.getId() + 1).next().get(0);
 				cfg.addEdge(node, postConvergeNode);
 

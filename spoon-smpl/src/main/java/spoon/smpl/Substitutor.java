@@ -433,7 +433,7 @@ public class Substitutor implements CtVisitor {
 
 	@Override
 	public <T> void visitCtConstructorCall(CtConstructorCall<T> ctConstructorCall) {
-		// TODO: identifier substitution
+		System.out.println("SATD ID: IMPLEMENTATION");
 
 		ctConstructorCall.getArguments().forEach(e -> e.accept(this));
 	}
@@ -541,7 +541,7 @@ public class Substitutor implements CtVisitor {
 
 		if (bindings.containsKey(typename)) {
 			if (!reference.isParentInitialized()) {
-				// TODO: why does this case occur? e.g method header transform using type metavar
+				System.out.println("SATD ID: DESIGN");
 				reference.setSimpleName(((CtTypeReference<?>) bindings.get(typename)).getSimpleName());
 			} else {
 				reference.replace((CtElement) bindings.get(typename));

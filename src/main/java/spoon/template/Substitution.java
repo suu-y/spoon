@@ -539,7 +539,7 @@ public abstract class Substitution {
 	public static <T extends CtType<?>> T substitute(Template<?> template, T templateType) {
 		// result.setParent(templateType.getParent());
 		CtType<?> result = TemplateBuilder.createTemplateBuilder(templateType, template).substituteSingle(null, CtType.class);
-		//TODO check if it is still needed
+		System.out.println("SATD ID: IMPLEMENTATION");
 		result.setPositions(null);
 		return (T) result;
 	}

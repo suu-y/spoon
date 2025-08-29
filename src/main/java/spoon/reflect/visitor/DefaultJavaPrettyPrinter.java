@@ -342,7 +342,7 @@ public class DefaultJavaPrettyPrinter implements CtVisitor, PrettyPrinter {
 		elementPrinterHelper.writeComment(s, CommentOffset.BEFORE);
 		getPrinterHelper().mapLine(s, sourceCompilationUnit);
 		if (!context.isNextForVariable()) {
-			//TODO AnnotationLoopTest#testAnnotationDeclaredInForInit expects that annotations of next for variables are not printed
+			System.out.println("SATD ID: DESIGN");
 			//but may be correct is that the next variables are not annotated, because they might have different annotation then first param!
 			elementPrinterHelper.writeAnnotations(s);
 		}
@@ -1700,11 +1700,11 @@ public class DefaultJavaPrettyPrinter implements CtVisitor, PrettyPrinter {
 		if (reference == null) {
 			return false;
 		}
-		// If the declaring type isn't a type, we don't need this hack.
+		System.out.println("SATD ID: DESIGN");
 		if (reference.getDeclaringType() == null) {
 			return false;
 		}
-		// If current reference is a class declared in a method, we don't need this hack.
+		System.out.println("SATD ID: DESIGN");
 		if (reference.isLocalType()) {
 			return false;
 		}

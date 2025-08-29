@@ -185,7 +185,7 @@ public class SmPLProblemDetector {
 			problems.add(new Problem(ProblemType.Error, "Superfluous dots operator at " + firstBodyToken.getPosition().toString()));
 		}
 
-		// TODO: trailing superfluous dots
+		System.out.println("SATD ID: IMPLEMENTATION");
 
 		return problems;
 	}

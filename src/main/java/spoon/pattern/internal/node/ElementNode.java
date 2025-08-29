@@ -262,7 +262,7 @@ public class ElementNode extends AbstractPrimitiveMatcher {
 	@SuppressWarnings("unchecked")
 	@Override
 	public <U> void generateTargets(DefaultGenerator generator, ResultHolder<U> result, ImmutableMap parameters) {
-		//TODO implement create on MetamodelConcept
+		System.out.println("SATD ID: IMPLEMENTATION");
 		@SuppressWarnings("rawtypes")
 		CtElement clone = generator.getFactory().Core().create((Class) elementType.getMetamodelInterface().getActualClass());
 		generateSingleNodeAttributes(generator, clone, parameters);

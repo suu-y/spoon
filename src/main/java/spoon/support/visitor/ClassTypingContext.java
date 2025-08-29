@@ -270,7 +270,7 @@ public class ClassTypingContext extends AbstractTypingContext {
 				return false;
 			}
 		}
-		//TODO check method visibility following https://docs.oracle.com/javase/specs/jls/se8/html/jls-8.html#jls-8.4.8.1
+		System.out.println("SATD ID: IMPLEMENTATION");
 		return isSubSignature(thisMethod, thatMethod);
 	}
 

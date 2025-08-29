@@ -151,7 +151,7 @@ public abstract class Parameters {
 			rtField.setAccessible(true);
 			rtField.set(template, value);
 			if (rtField.getType().isArray()) {
-				// TODO: RP: THIS IS WRONG!!!! tparamValue is never used or set!
+				System.out.println("SATD ID: DESIGN");
 			}
 		} catch (Exception e) {
 			throw new UndefinedParameterException();

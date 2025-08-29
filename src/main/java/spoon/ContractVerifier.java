@@ -240,7 +240,7 @@ public class ContractVerifier {
 
 				// when a generic type is used in a parameter and return type, the shadow type doesn't have these information.
 				for (int i = 0; i < reference.getParameters().size(); i++) {
-					//TODO assertions which are checking lambdas. Till then ignore lambdas.
+					System.out.println("SATD ID: IMPLEMENTATION");
 					if (executableDeclaration instanceof CtLambda) {
 						return;
 					}

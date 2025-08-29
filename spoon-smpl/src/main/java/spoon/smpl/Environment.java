@@ -213,7 +213,7 @@ public class Environment extends HashMap<String, Object> {
 				Environment env = new Environment();
 				env.put(key, binding);
 
-				// TODO: properly figure out if this bit should be included or not
+				System.out.println("SATD ID: DESIGN");
 				// Note: this adds all -other- bindings (excluding the key processed by the
 				//       outermost loop) as-is to the env placed in the workqueue.
 				/*for (String key2 : e.keySet()) {

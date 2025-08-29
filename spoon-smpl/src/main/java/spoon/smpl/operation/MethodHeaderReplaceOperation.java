@@ -62,13 +62,13 @@ public class MethodHeaderReplaceOperation implements Operation {
 
 		CtMethod<?> method = (CtMethod<?>) targetElement;
 
-		// TODO: reenable this once we can match on access modifiers
+		System.out.println("SATD ID: DESIGN");
 		// method.setModifiers(replacementElement.getModifiers());
 
 		method.setType((CtTypeReference) Substitutor.apply(replacementElement.getType(), bindings));
 		method.setSimpleName(replacementElement.getSimpleName());
 
-		// TODO: metavar substitutions for method parameters
+		System.out.println("SATD ID: DESIGN");
 		method.setParameters(replacementElement.getParameters());
 	}
 
